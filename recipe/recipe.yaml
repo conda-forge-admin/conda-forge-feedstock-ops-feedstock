@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: conda-forge-feedstock-ops
-  version: "0.21.1"
+  version: "0.22.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://github.com/regro/conda-forge-feedstock-ops/archive/refs/tags/${{ version }}.tar.gz
-  sha256: 1d94e954845b5e1f939a854e062e7cce2cbab827e6f36f550a3eb1c2543eaaf0
+  sha256: 0d889eca047b9723be2ddd90f8d668bf726fc03f147c4fc53c711e4440699977
 
 build:
   number: 0
